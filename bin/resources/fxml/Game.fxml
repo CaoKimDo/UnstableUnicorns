@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane fx:id="backgroundAnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1080.0" prefWidth="1920.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="UnstableUnicorns.GameController">
+   <children>
+      <ScrollPane fx:id="scrollPane3" hbarPolicy="ALWAYS" layoutX="1395.0" layoutY="423.0" pannable="true" prefWidth="549.0" rotate="-90.0" vbarPolicy="NEVER">
+         <content>
+            <GridPane fx:id="stableGridPane3" hgap="3.0" vgap="3.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+               </rowConstraints>
+               <padding>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <ScrollPane fx:id="scrollPane2" hbarPolicy="ALWAYS" layoutX="859.5" layoutY="88.0" pannable="true" prefWidth="549.0" rotate="180.0" vbarPolicy="NEVER">
+         <content>
+            <GridPane fx:id="stableGridPane2" hgap="3.0" vgap="3.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+               </rowConstraints>
+               <padding>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <ScrollPane fx:id="scrollPane1" hbarPolicy="ALWAYS" layoutX="313.0" layoutY="423.0" pannable="true" prefWidth="549.0" rotate="90.0" vbarPolicy="NEVER">
+         <content>
+            <GridPane fx:id="stableGridPane1" hgap="3.0" vgap="3.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+                  <RowConstraints minHeight="104.75" vgrow="NEVER" />
+               </rowConstraints>
+               <padding>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <ScrollPane fx:id="scrollPane0" hbarPolicy="ALWAYS" layoutX="859.5" layoutY="762.0" pannable="true" prefWidth="549.0" vbarPolicy="NEVER">
+         <content>
+            <GridPane fx:id="stableGridPane0" hgap="3.0" vgap="3.0">
+              <columnConstraints>
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="104.75" vgrow="NEVER" />
+                <RowConstraints minHeight="104.75" vgrow="NEVER" />
+              </rowConstraints>
+               <padding>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <ImageView fx:id="discardPileImageView" fitHeight="230.0" fitWidth="165.0" layoutX="415.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/Logo.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="deckImageView" fitHeight="230.0" fitWidth="176.0" layoutX="596.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/800.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="nurseryImageView" fitHeight="230.0" fitWidth="165.0" layoutX="506.0" layoutY="833.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/Logo.png" />
+         </image></ImageView>
+      <ImageView fx:id="largeCardImageView1" fitHeight="452.0" fitWidth="323.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/801.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="largeCardImageView" fitHeight="452.0" fitWidth="323.0" layoutY="628.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/Rules.png" />
+         </image></ImageView>
+      <TextFlow layoutX="1673.0" layoutY="387.0" prefHeight="32.0" prefWidth="274.5" rotate="-90.0" textAlignment="CENTER">
+         <children>
+            <Text fx:id="nameText3" strokeType="OUTSIDE" strokeWidth="0.0" text="PlayerName3">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+      <TextFlow layoutX="860.0" layoutY="54.5" prefHeight="32.0" prefWidth="274.5" textAlignment="CENTER">
+         <children>
+            <Text fx:id="nameText2" strokeType="OUTSIDE" strokeWidth="0.0" text="PlayerName2">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+      <TextFlow layoutX="309.0" layoutY="387.0" prefHeight="32.0" prefWidth="274.5" rotate="90.0" textAlignment="CENTER">
+         <children>
+            <Text fx:id="nameText1" strokeType="OUTSIDE" strokeWidth="0.0" text="PlayerName1">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+      <TextFlow layoutX="860.0" layoutY="1047.0" prefHeight="32.0" prefWidth="274.5" textAlignment="CENTER">
+         <children>
+            <Text fx:id="nameText0" strokeType="OUTSIDE" strokeWidth="0.0" text="PlayerName0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+         </children>
+      </TextFlow>
+      <Button layoutX="-1.0" layoutY="452.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="323.0" text="Being played/triggered" underline="true">
+         <font>
+            <Font name="System Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutY="587.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="215.0" text="Card viewer" underline="true">
+         <font>
+            <Font name="System Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="targetButton" layoutX="216.0" layoutY="587.0" mnemonicParsing="false" onAction="#targetButtonAction" prefHeight="40.0" prefWidth="108.0" text="Target">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="859.5" layoutY="997.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="269.5" text="Neigh">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="1672.0" layoutY="660.0" mnemonicParsing="false" onAction="#viewHandMouseClicked3" prefHeight="40.0" prefWidth="269.5" rotate="-90.0" text="View hand">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="1139.0" layoutY="47.4" mnemonicParsing="false" onAction="#viewHandMouseClicked2" prefHeight="40.0" prefWidth="269.5" text="View hand">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="316.0" layoutY="660.0" mnemonicParsing="false" onAction="#viewHandMouseClicked1" prefHeight="40.0" prefWidth="269.5" rotate="90.0" text="View hand">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="1139.0" layoutY="997.0" mnemonicParsing="false" onAction="#viewHandMouseClicked0" prefHeight="40.0" prefWidth="269.5" text="View hand">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Group fx:id="infoGroup" layoutX="778.0" layoutY="369.0" visible="false">
+         <children>
+            <Button fx:id="noButton" layoutY="290.0" mnemonicParsing="false" onAction="#noButtonAction" prefHeight="40.0" prefWidth="356.0" text="No" textFill="#ff0606" underline="true">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Button>
+            <Button fx:id="yesButton" layoutX="356.0" layoutY="290.0" mnemonicParsing="false" onAction="#yesButtonAction" prefHeight="40.0" prefWidth="356.0" text="Yes" textFill="#3acf49" underline="true">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Button>
+            <TextFlow fx:id="textFlow" prefHeight="290.0" prefWidth="712.0" textAlignment="CENTER">
+               <children>
+                  <Text fx:id="text" strokeType="OUTSIDE" strokeWidth="0.0" text="Text" textAlignment="CENTER">
+                     <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                     </font>
+                  </Text>
+               </children>
+            </TextFlow>
+         </children>
+      </Group>
+      <ScrollPane fx:id="cardsScrollPane" fitToWidth="true" hbarPolicy="NEVER" layoutX="377.5" layoutY="60.0" pannable="true" prefHeight="700.4" prefWidth="1510.0" visible="false">
+         <content>
+            <GridPane fx:id="cardsGridPane" gridLinesVisible="true" hgap="10.0" prefHeight="700.4" prefWidth="1510.0" vgap="10.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="335.2" prefHeight="335.2" vgrow="ALWAYS" />
+                  <RowConstraints minHeight="335.2" prefHeight="335.2" vgrow="ALWAYS" />
+               </rowConstraints>
+               <padding>
+                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+               </padding>
+            </GridPane>
+         </content>
+      </ScrollPane>
+      <GridPane fx:id="handGridPane3" gridLinesVisible="true" hgap="10.0" layoutX="377.5" layoutY="60.0" prefHeight="700.4" prefWidth="1510.0" vgap="10.0" visible="false">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </GridPane>
+      <GridPane fx:id="handGridPane2" gridLinesVisible="true" hgap="10.0" layoutX="377.5" layoutY="60.0" prefHeight="700.4" prefWidth="1510.0" vgap="10.0" visible="false">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </GridPane>
+      <GridPane fx:id="handGridPane1" gridLinesVisible="true" hgap="10.0" layoutX="377.5" layoutY="60.0" prefHeight="700.4" prefWidth="1510.0" vgap="10.0" visible="false">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </GridPane>
+      <GridPane fx:id="handGridPane0" gridLinesVisible="true" hgap="10.0" layoutX="377.5" layoutY="60.0" prefHeight="700.4" prefWidth="1510.0" vgap="10.0" visible="false">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </GridPane>
+      <GridPane fx:id="selectBabyUnicornGridPane" gridLinesVisible="true" hgap="10.0" layoutX="377.5" layoutY="17.2" prefHeight="1045.6" prefWidth="1510.0" vgap="10.0" visible="false">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </GridPane>
+   </children>
+</AnchorPane>

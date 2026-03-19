@@ -1,0 +1,758 @@
+[
+    {
+        "id": 101,
+        "name": "Baby Narwhal",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/101.png"
+    },
+    {
+        "id": 102,
+        "name": "Baby Unicorn (Black)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/102.png"
+    },
+    {
+        "id": 103,
+        "name": "Baby Unicorn (Blue)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/103.png"
+    },
+    {
+        "id": 104,
+        "name": "Baby Unicorn (Brown)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/104.png"
+    },
+    {
+        "id": 105,
+        "name": "Baby Unicorn (Death)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/105.png"
+    },
+    {
+        "id": 106,
+        "name": "Baby Unicorn (Green)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/106.png"
+    },
+    {
+        "id": 107,
+        "name": "Baby Unicorn (Orange)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/107.png"
+    },
+    {
+        "id": 108,
+        "name": "Baby Unicorn (Pink)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/108.png"
+    },
+    {
+        "id": 109,
+        "name": "Baby Unicorn (Purple)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/109.png"
+    },
+    {
+        "id": 110,
+        "name": "Baby Unicorn (Rainbow)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/110.png"
+    },
+    {
+        "id": 111,
+        "name": "Baby Unicorn (Red)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/111.png"
+    },
+    {
+        "id": 112,
+        "name": "Baby Unicorn (Yellow)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/112.png"
+    },
+    {
+        "id": 113,
+        "name": "Baby Unicorn (White)",
+        "type": "Baby Unicorn",
+        "description": "If this card would be sacrificed, destroyed, or returned to your hand, return it to the Nursery instead.",
+        "cornerColor": "purple",
+        "quantity": 1,
+        "imagePath": "resources/images/113.png"
+    },
+    {
+        "id": 201,
+        "name": "Basic Unicorn (Blue)",
+        "type": "Basic Unicorn",
+        "description": "Popped collars are for date nights only.",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/201.png"
+    },
+    {
+        "id": 202,
+        "name": "Basic Unicorn (Green)",
+        "type": "Basic Unicorn",
+        "description": "Vinyl records and mixtapes only.",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/202.png"
+    },
+    {
+        "id": 203,
+        "name": "Basic Unicorn (Indigo)",
+        "type": "Basic Unicorn",
+        "description": "💖🙌💅🙌💖💁‍♀️💁‍♀️😂😂😂",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/203.png"
+    },
+    {
+        "id": 204,
+        "name": "Basic Unicorn (Orange)",
+        "type": "Basic Unicorn",
+        "description": "Pumpkin spice is the pumpkin spice of life.",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/204.png"
+    },
+    {
+        "id": 205,
+        "name": "Basic Unicorn (Purple)",
+        "type": "Basic Unicorn",
+        "description": "#nomakeup #nofilter #sunnies #shameless #selfie #basic #TGIF #unicornhairdontcare",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/205.png"
+    },
+    {
+        "id": 206,
+        "name": "Basic Unicorn (Red)",
+        "type": "Basic Unicorn",
+        "description": "Beards are like, so hot.",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/206.png"
+    },
+    {
+        "id": 207,
+        "name": "Basic Unicorn (Yellow)",
+        "type": "Basic Unicorn",
+        "description": "Dance like nobody's watching.",
+        "cornerColor": "indigo",
+        "quantity": 3,
+        "imagePath": "resources/images/207.png"
+    },
+    {
+        "id": 208,
+        "name": "Narwhal",
+        "type": "Basic Unicorn",
+        "description": "This card has no special powers, but it sure is cute!",
+        "cornerColor": "indigo",
+        "quantity": 1,
+        "imagePath": "resources/images/208.png"
+    },
+    {
+        "id": 301,
+        "name": "Alluring Narwhal",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may STEAL an Upgrade card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/301.png"
+    }, 
+    {
+        "id": 302,
+        "name": "Americorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may pull a card at random from another player's hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/302.png"
+    },
+    {
+        "id": 303,
+        "name": "Annoying Flying Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may force another player to DISCARD a card. If this card is sacrificed or destroyed, return it to your hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/303.png"
+    },
+    {
+        "id": 304,
+        "name": "Black Knight Unicorn",
+        "type": "Magical Unicorn",
+        "description": "If a Unicorn card in your Stable would be destroyed, you may SACRIFICE this card instead.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/304.png"
+    },
+    {
+        "id": 305,
+        "name": "Chainsaw Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may DESTROY an Upgrade card or SACRIFICE a Downgrade card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/305.png"
+    },
+    {
+        "id": 306,
+        "name": "Classy Narwhal",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may search the deck for an Upgrade card and add it to your hand, then shuffle the deck.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/306.png"
+    },
+    {
+        "id": 307,
+        "name": "Dark Angel Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may SACRIFICE a Unicorn card, then bring a Unicorn card from the discard pile into your Stable.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/307.png"
+    },
+    {
+        "id": 308,
+        "name": "Extremely Destructive Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, each player (including you) must SACRIFICE a Unicorn card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/308.png"
+    },
+    {
+        "id": 309,
+        "name": "Ginormous Unicorn",
+        "type": "Magical Unicorn",
+        "description": "This card counts for 2 Unicorns. You cannot play any Neigh cards.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/309.png"
+    },
+    {
+        "id": 310,
+        "name": "Greedy Flying Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, DRAW a card. If this card is sacrificed or destroyed, return it to your hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/310.png"
+    },
+    {
+        "id": 311,
+        "name": "Llamacorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, each player (including you) must DISCARD a card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/311.png"
+    },
+    {
+        "id": 312,
+        "name": "Magical Flying Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may add a Magic card from the discard pile to your hand. If this card is sacrificed or destroyed, return it to your hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/312.png"
+    },
+    {
+        "id": 313,
+        "name": "Magical Kittencorn",
+        "type": "Magical Unicorn",
+        "description": "This card cannot be destroyed by Magic cards.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/313.png"
+    },
+    {
+        "id": 314,
+        "name": "Majestic Flying Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may add a Unicorn card from the discard pile to your hand. If this card is sacrificed or destroyed, return it to your hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/314.png"
+    },
+    {
+        "id": 315,
+        "name": "Mother Goose Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may bring a Baby Unicorn card from the Nursery into your Stable.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/315.png"
+    },
+    {
+        "id": 316,
+        "name": "Mermaid Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, return a card in another player's Stable to their hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/316.png"
+    },
+    {
+        "id": 317,
+        "name": "Narwhal Torpedo",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, SACRIFICE all Downgrade cards in your Stable.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/317.png"
+    },
+    {
+        "id": 318,
+        "name": "Necromancer Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may DISCARD 2 Unicorn cards, then bring a Unicorn card from the discard pile into your Stable.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/318.png"
+    },
+    {
+        "id": 319,
+        "name": "Queen Bee Unicorn",
+        "type": "Magical Unicorn",
+        "description": "Basic Unicorn cards cannot enter any player's Stable except yours.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/319.png"
+    },
+    {
+        "id": 320,
+        "name": "Rainbow Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may bring a Basic Unicorn card from your hand into your Stable.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/320.png"
+    },
+    {
+        "id": 321,
+        "name": "Rhinocorn",
+        "type": "Magical Unicorn",
+        "description": "If this card is in your Stable at the beginning of your turn, you may DESTROY a Unicorn card. If you do, immediately end your turn.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/321.png"
+    },
+    {
+        "id": 322,
+        "name": "Seductive Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may DISCARD a card, then STEAL a Unicorn card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/322.png"
+    },
+    {
+        "id": 323,
+        "name": "Shabby the Narwhal",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may search the deck for a Downgrade card and add it to your hand, then shuffle the deck.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/323.png"
+    },
+    {
+        "id": 324,
+        "name": "Shark With a Horn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may SACRIFICE this card, then DESTROY a Unicorn card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/324.png"
+    },
+    {
+        "id": 325,
+        "name": "Stabby the Unicorn",
+        "type": "Magical Unicorn",
+        "description": "If this card is sacrificed or destroyed, you may DESTROY a Unicorn card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/325.png"
+    },
+    {
+        "id": 326,
+        "name": "Swift Flying Unicorn",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may add a Neigh card from the discard pile to your hand. If this card is sacrificed or destroyed, return it to your hand.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/326.png"
+    },
+    {
+        "id": 327,
+        "name": "The Great Narwhal",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, you may search the deck for a card with 'Narwhal' in its name and add it to your hand, then shuffle the deck.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/327.png"
+    },
+    {
+        "id": 328,
+        "name": "Unicorn on the Cob",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, DRAW 2 cards and DISCARD a card.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/328.png"
+    },
+    {
+        "id": 329,
+        "name": "Unicorn Oracle",
+        "type": "Magical Unicorn",
+        "description": "When this card enters your Stable, look at the top 3 cards of the deck and add one of them to your hand, then return the other two to the top of the deck in any order.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/329.png"
+    },
+    {
+        "id": 330,
+        "name": "Unicorn Phoenix",
+        "type": "Magical Unicorn",
+        "description": "If this card would be sacrificed or destroyed, you may DISCARD a card instead.",
+        "cornerColor": "blue",
+        "quantity": 1,
+        "imagePath": "resources/images/330.png"
+    },
+    {
+        "id": 401,
+        "name": "Back Kick",
+        "type": "Magic",
+        "description": "Return a card in another player's Stable to their hand. That player must DISCARD a card.",
+        "cornerColor": "green",
+        "quantity": 3,
+        "imagePath": "resources/images/401.png"
+    },
+    {
+        "id": 402,
+        "name": "Blatant Thievery",
+        "type": "Magic",
+        "description": "Look at another player's hand. Choose a card and add it to your hand.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/402.png"
+    },
+    {
+        "id": 403,
+        "name": "Change of Luck",
+        "type": "Magic",
+        "description": "DRAW 2 cards and DISCARD 3 cards, then take another turn.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/403.png"
+    },
+    {
+        "id": 404,
+        "name": "Glitter Tornado",
+        "type": "Magic",
+        "description": "Return a card in each player's Stable (including yours) to their hand.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/404.png"
+    },
+    {
+        "id": 405,
+        "name": "Good Deal",
+        "type": "Magic",
+        "description": "DRAW 3 cards and DISCARD a card.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/405.png"
+    },
+    {
+        "id": 406,
+        "name": "Kiss of Life",
+        "type": "Magic",
+        "description": "Bring a Unicorn card from the discard pile into your Stable.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/406.png"
+    },
+    {
+        "id": 407,
+        "name": "Mystical Vortex",
+        "type": "Magic",
+        "description": "Each player (including you) must DISCARD a card. Shuffle the discard pile into the deck.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/407.png"
+    },
+    {
+        "id": 408,
+        "name": "Re-Target",
+        "type": "Magic",
+        "description": "Move an Upgrade or Downgrade card from any player's Stable to any other player's Stable.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/408.png"
+    },
+    {
+        "id": 409,
+        "name": "Reset Button",
+        "type": "Magic",
+        "description": "Each player (including you) must SACRIFICE all Upgrade and Downgrade cards in their Stable. Shuffle the discard pile into the deck.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/409.png"
+    },
+    {
+        "id": 410,
+        "name": "Shake Up",
+        "type": "Magic",
+        "description": "Shuffle this card, your hand, and the discard pile into the deck. DRAW 5 cards.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/410.png"
+    },
+    {
+        "id": 411,
+        "name": "Targeted Destruction",
+        "type": "Magic",
+        "description": "DESTROY an Upgrade card or SACRIFICE a Downgrade card.",
+        "cornerColor": "green",
+        "quantity": 1,
+        "imagePath": "resources/images/411.png"
+    },
+    {
+        "id": 412,
+        "name": "Two-For-One",
+        "type": "Magic",
+        "description": "SACRIFICE a card, then DESTROY 2 cards.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/412.png"
+    },
+    {
+        "id": 413,
+        "name": "Unfair Bargain",
+        "type": "Magic",
+        "description": "Trade hands with any other player.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/413.png"
+    },
+    {
+        "id": 414,
+        "name": "Unicorn Poison",
+        "type": "Magic",
+        "description": "DESTROY a Unicorn card.",
+        "cornerColor": "green",
+        "quantity": 3,
+        "imagePath": "resources/images/414.png"
+    },
+    {
+        "id": 415,
+        "name": "Unicorn Swap",
+        "type": "Magic",
+        "description": "Move a Unicorn card in your Stable to any other player's Stable, then STEAL a Unicorn card from that player's Stable.",
+        "cornerColor": "green",
+        "quantity": 2,
+        "imagePath": "resources/images/415.png"
+    },
+    {
+        "id": 501,
+        "name": "Barbed Wire",
+        "type": "Downgrade",
+        "description": "Each time a Unicorn card enters or leaves your Stable, DISCARD a card.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/501.png"
+    },
+    {
+        "id": 502,
+        "name": "Blinding Light",
+        "type": "Downgrade",
+        "description": "All of your Unicorn cards are considered Basic Unicorns with no effects.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/502.png"
+    },
+    {
+        "id": 503,
+        "name": "Broken Stable",
+        "type": "Downgrade",
+        "description": "You cannot play Upgrade cards.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/503.png"
+    },
+    {
+        "id": 504,
+        "name": "Nanny Cam",
+        "type": "Downgrade",
+        "description": "Your hand must be visible to all players.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/504.png"
+    },
+    {
+        "id": 505,
+        "name": "Pandamonium",
+        "type": "Downgrade",
+        "description": "All of your Unicorns are considered Pandas. Cards that affect Unicorn cards do not affect your Pandas.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/505.png"
+    },
+    {
+        "id": 506,
+        "name": "Sadistic Ritual",
+        "type": "Downgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, SACRIFICE a Unicorn card, then DRAW a card.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/506.png"
+    },
+    {
+        "id": 507,
+        "name": "Slowdown",
+        "type": "Downgrade",
+        "description": "You cannot play Neigh cards.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/507.png"
+    },
+    {
+        "id": 508,
+        "name": "Tiny Stable",
+        "type": "Downgrade",
+        "description": "If at any time you have more than 5 Unicorns in your Stable, SACRIFICE a Unicorn card.",
+        "cornerColor": "yellow",
+        "quantity": 1,
+        "imagePath": "resources/images/508.png"
+    },
+    {
+        "id": 601,
+        "name": "Caffeine Overload",
+        "type": "Upgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, you may SACRIFICE a card, then DRAW 2 cards.",
+        "cornerColor": "orange",
+        "quantity": 1,
+        "imagePath": "resources/images/601.png"
+    },
+    {
+        "id": 602,
+        "name": "Claw Machine",
+        "type": "Upgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, you may DISCARD a card, then DRAW a card.",
+        "cornerColor": "orange",
+        "quantity": 3,
+        "imagePath": "resources/images/602.png"
+    },
+    {
+        "id": 603,
+        "name": "Double Dutch",
+        "type": "Upgrade",
+        "description": " If this card is in your Stable at the beginning of your turn, you may play 2 cards during your Action phase.",
+        "cornerColor": "orange",
+        "quantity": 1,
+        "imagePath": "resources/images/603.png"
+    },
+    {
+        "id": 604,
+        "name": "Glitter Bomb",
+        "type": "Upgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, you may SACRIFICE a card, then DESTROY a card.",
+        "cornerColor": "orange",
+        "quantity": 2,
+        "imagePath": "resources/images/604.png"
+    },
+    {
+        "id": 605,
+        "name": "Rainbow Aura",
+        "type": "Upgrade",
+        "description": "Your Unicorn cards cannot be destroyed.",
+        "cornerColor": "orange",
+        "quantity": 1,
+        "imagePath": "resources/images/605.png"
+    },
+    {
+        "id": 606,
+        "name": "Rainbow Lasso",
+        "type": "Upgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, you may DISCARD 3 cards, then STEAL a Unicorn card.",
+        "cornerColor": "orange",
+        "quantity": 1,
+        "imagePath": "resources/images/606.png"
+    },
+    {
+        "id": 607,
+        "name": "Stable Artillery",
+        "type": "Upgrade",
+        "description": "If this card is in your Stable at the beginning of your turn, you may DISCARD 2 cards, then DESTROY a Unicorn card.",
+        "cornerColor": "orange",
+        "quantity": 3,
+        "imagePath": "resources/images/607.png"
+    },
+    {
+        "id": 608,
+        "name": "Yay",
+        "type": "Upgrade",
+        "description": "Cards you play cannot be Neigh'd.",
+        "cornerColor": "orange",
+        "quantity": 2,
+        "imagePath": "resources/images/608.png"
+    },
+    {
+        "id": 701,
+        "name": "Neigh",
+        "type": "Instant",
+        "description": "Play this card when another player tries to play a card. Stop their card from being played and send it to the discard pile.",
+        "cornerColor": "red",
+        "quantity": 14,
+        "imagePath": "resources/images/701.png"
+    },
+    {
+        "id": 702,
+        "name": "Super Neigh",
+        "type": "Instant",
+        "description": "Play this card when another player tries to play a card. Stop their card from being played and send it to the discard pile. This card cannot be Neigh'd.",
+        "cornerColor": "red",
+        "quantity": 1,
+        "imagePath": "resources/images/702.png"
+    }
+]

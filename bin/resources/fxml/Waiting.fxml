@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="UnstableUnicorns.WaitingController">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/Banner.png" />
+         </image>
+      </ImageView>
+      <Button layoutX="305.0" layoutY="490.0" mnemonicParsing="false" onAction="#letsPlay" prefHeight="26.0" prefWidth="190.0" text="LET'S PLAY!" />
+      <Button layoutX="30.0" layoutY="550.0" mnemonicParsing="false" onAction="#returnPlayMenu" text="Close this server" />
+      <Label layoutX="118.0" layoutY="233.0" text="Server information" underline="true">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="559.0" layoutY="233.0" text="Players" underline="true">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="254.0" layoutY="174.0" text="Waiting for players" textFill="#1d6bb9">
+         <font>
+            <Font name="System Bold Italic" size="32.0" />
+         </font>
+      </Label>
+      <ListView fx:id="serverInfoListView" layoutX="30.0" layoutY="264.0" prefHeight="142.0" prefWidth="355.0" />
+      <ListView fx:id="playersListView" layoutX="415.0" layoutY="264.0" prefHeight="189.33" prefWidth="355.0" />
+   </children>
+</AnchorPane>
